@@ -5,10 +5,8 @@
 
 # Бранд на DevOps клуба в ТУЕС
 
-Логото, цветовете, шрифтовете и графиките на [DevOps клуба](https://devops.elsys.club). Как се ползват е в [насоките](guidelines.md).
+Това репо съдържа логото, цветовете, шрифтовете и графиките на [DevOps клуба](https://devops.elsys.club) и [насоките](guidelines.md) за използването им.
 
 ## Лиценз
 
-Логото и графиките са идентичността на клуба, [всички права запазени](LICENSES/LicenseRef-TUES-DevOps-Brand.txt). Лицензът на всеки файл е в [`REUSE.toml`](REUSE.toml).
-
-Кормилото е от логото на [Kubernetes](https://github.com/kubernetes/kubernetes/tree/master/logo) (The Kubernetes Authors, CC-BY-4.0), с променени цвят и фон. Kubernetes е търговска марка на The Linux Foundation.
+Лицензирането следва спецификацията [REUSE](https://reuse.software).
