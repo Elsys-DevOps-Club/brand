@@ -4,7 +4,7 @@ version = 1
 # чупи reuse lint, докато някой не реши под какъв лиценз е.
 
 [[annotations]]
-path = ["README.md", "REUSE.toml", ".gitattributes", ".github/**"]
+path = ["README.md", "guidelines.md", "REUSE.toml", ".gitattributes", ".github/**"]
 precedence = "closest"
 SPDX-FileCopyrightText = "2026 TUES DevOps"
 SPDX-License-Identifier = "CC-BY-4.0"
@@ -17,7 +17,7 @@ SPDX-License-Identifier = "CC0-1.0"
 
 # Графиките на клуба съдържат кормилото на Kubernetes, затова са под двата лиценза.
 [[annotations]]
-path = ["logo/**", "print/**", "social/**", "brand/brand-guide.pdf"]
+path = ["logo/**", "print/**", "social/**"]
 precedence = "closest"
 SPDX-FileCopyrightText = ["2026 TUES DevOps", "The Kubernetes Authors"]
 SPDX-License-Identifier = "LicenseRef-TUES-DevOps-Brand AND CC-BY-4.0"
