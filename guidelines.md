@@ -93,15 +93,22 @@
 
 ## Готови графики
 
-<img src="social/png/banner-social-preview-1280x640.png" alt="Банер за GitHub" width="420">
-<img src="social/png/avatar-tues3-ink-512.png" alt="Препоръчан аватар" width="210">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="social/png/banner-social-preview-1280x640.png">
+  <img src="social/png/banner-social-preview-1280x640-light.png" alt="Банер за GitHub" width="420">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="social/png/avatar-tues2-ink-512.png">
+  <img src="social/png/avatar-tues2-white-512.png" alt="Аватар" width="210">
+</picture>
 
 - `banner-social-preview-1280x640`: social preview на хранилищата в GitHub.
 - `banner-social-preview-1200x630`: Open Graph картинката на [devops.elsys.club](https://devops.elsys.club).
 - `banner-header-1500x500`: хедър на профил.
-- `banner-sigma-3296x800`: корицата на клуба в Sigma, само PNG.
-- `avatar-tues3-*`: препоръчаният аватар, „TUES“ над „DevOps“, както при другите клубове.
+- `banner-sigma-3296x800`: корицата на клуба в Sigma.
 - `print/stickers/`: печат в шест варианта, надпис и хексагон 2″×2.3″.
+
+Банерите без суфикс са за тъмна тема, със суфикс `-light` за светла. При аватарите темата е в името на фона: `ink` за тъмна, `white` за светла.
 
 Файловете са в `social/` като SVG и в `social/png/` като PNG, защото GitHub и Discord не приемат SVG.
 
