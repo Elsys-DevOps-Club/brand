@@ -98,8 +98,8 @@
   <img src="social/png/banner-social-preview-1280x640-light.png" alt="Банер за GitHub" width="420">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="social/png/avatar-tues2-ink-512.png">
-  <img src="social/png/avatar-tues2-white-512.png" alt="Аватар" width="210">
+  <source media="(prefers-color-scheme: dark)" srcset="social/png/avatar-wordmark-stacked-ink-512.png">
+  <img src="social/png/avatar-wordmark-stacked-white-512.png" alt="Аватар" width="210">
 </picture>
 
 - `banner-social-preview-1280x640`: social preview на хранилищата в GitHub.
