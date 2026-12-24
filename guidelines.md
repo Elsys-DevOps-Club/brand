@@ -56,7 +56,7 @@
 - Mist `#A9B4C7`: вторичен текст върху тъмно
 - Sky `#7FA6F2`: акцентен текст върху тъмно
 
-Стойностите се вземат от [`brand/colors.css`](brand/colors.css) или [`brand/tokens.json`](brand/tokens.json).
+Стойностите се вземат от [`colors/colors.css`](colors/colors.css) или [`colors/tokens.json`](colors/tokens.json).
 
 Контрастът на текста е поне 4.5:1 (WCAG AA).
 

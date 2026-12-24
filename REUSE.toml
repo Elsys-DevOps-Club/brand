@@ -10,7 +10,7 @@ SPDX-FileCopyrightText = "2026 TUES DevOps"
 SPDX-License-Identifier = "CC-BY-4.0"
 
 [[annotations]]
-path = ["brand/colors.css", "brand/tokens.json"]
+path = "colors/**"
 precedence = "closest"
 SPDX-FileCopyrightText = "2026 TUES DevOps"
 SPDX-License-Identifier = "CC0-1.0"
