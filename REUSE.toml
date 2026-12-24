@@ -1,0 +1,47 @@
+version = 1
+
+# Няма общо правило за "**" нарочно: нов файл извън описаните пътища
+# чупи reuse lint, докато някой не реши под какъв лиценз е.
+
+[[annotations]]
+path = ["README.md", "REUSE.toml", ".gitattributes", ".github/**"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 TUES DevOps"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["brand/colors.css", "brand/tokens.json"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 TUES DevOps"
+SPDX-License-Identifier = "CC0-1.0"
+
+# Графиките на клуба съдържат кормилото на Kubernetes, затова са под двата лиценза.
+[[annotations]]
+path = ["logo/**", "print/**", "social/**", "brand/brand-guide.pdf"]
+precedence = "closest"
+SPDX-FileCopyrightText = ["2026 TUES DevOps", "The Kubernetes Authors"]
+SPDX-License-Identifier = "LicenseRef-TUES-DevOps-Brand AND CC-BY-4.0"
+
+# Само кормилото, прецветено или върху плътен фон. Клубът няма права върху него.
+[[annotations]]
+path = [
+  "logo/helm/**",
+  "social/avatar-helm-512.svg",
+  "social/png/avatar-helm-512.png",
+  "web/**",
+]
+precedence = "closest"
+SPDX-FileCopyrightText = "The Kubernetes Authors"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "fonts/*JetBrainsMono*"
+precedence = "closest"
+SPDX-FileCopyrightText = "2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "fonts/*SpaceGrotesk*"
+precedence = "closest"
+SPDX-FileCopyrightText = "2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)"
+SPDX-License-Identifier = "OFL-1.1"

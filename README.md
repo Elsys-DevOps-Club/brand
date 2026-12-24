@@ -58,9 +58,17 @@ fonts/          Space Grotesk, JetBrains Mono
 
 Space Grotesk Bold е за логото и латинските заглавия. Няма кирилица, затова българският текст е с JetBrains Mono. Текстът във всички SVG е превърнат в криви и не зависи от инсталирани шрифтове.
 
-## Права
+## Лиценз
 
 > [!IMPORTANT]
-> Логото и графиките са идентичността на клуба. Всички права запазени. Подробности в [`COPYRIGHT.txt`](COPYRIGHT.txt).
+> Логото и графиките са идентичността на клуба. Всички права запазени, условията са в [`LicenseRef-TUES-DevOps-Brand`](LICENSES/LicenseRef-TUES-DevOps-Brand.txt).
 
-Иконата и кормилото са от официалния CNCF artwork ([`cncf/artwork`](https://github.com/cncf/artwork)), без промени в геометрията. Kubernetes е търговска марка на The Linux Foundation. Шрифтовете са под SIL Open Font License 1.1, текстът на лиценза е до всеки шрифт в `fonts/`.
+- Надписът, печатът, банерите, стикерите и насоките: всички права запазени, без кормилото в тях.
+- Кормилото и всичко, което е само кормило (`logo/helm/`, `web/`, `avatar-helm-512`): CC-BY-4.0, The Kubernetes Authors. [Лицензът](https://github.com/kubernetes/kubernetes/blob/master/logo/LICENSE) е от `kubernetes/kubernetes`, файлът е от [`cncf/artwork`](https://github.com/cncf/artwork). Променени са само цветът и фонът, не и геометрията.
+- `brand/colors.css` и `brand/tokens.json`: CC0-1.0.
+- Шрифтовете: OFL-1.1, текстът е и до всеки шрифт в `fonts/`.
+- Останалото: CC-BY-4.0.
+
+Kubernetes е търговска марка на The Linux Foundation. Клубът не е свързан с нея и не е одобрен от нея.
+
+Лицензирането следва спецификацията [REUSE](https://reuse.software). Точният лиценз на всеки файл е в [`REUSE.toml`](REUSE.toml), текстовете са в [`LICENSES/`](LICENSES/).
