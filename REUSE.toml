@@ -24,12 +24,7 @@ SPDX-License-Identifier = "LicenseRef-TUES-DevOps-Brand AND CC-BY-4.0"
 
 # Само кормилото, прецветено или върху плътен фон. Клубът няма права върху него.
 [[annotations]]
-path = [
-  "logo/helm/**",
-  "social/avatar-helm-512.svg",
-  "social/png/avatar-helm-512.png",
-  "web/**",
-]
+path = "web/**"
 precedence = "closest"
 SPDX-FileCopyrightText = "The Kubernetes Authors"
 SPDX-License-Identifier = "CC-BY-4.0"
